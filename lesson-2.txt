@@ -1,0 +1,4 @@
+1. git init: khởi tạo repo mới
+2. git add <file name>: thêm 1 file cụ thể vào commit
+3. git add .: thêm tất cả các file có thay đổi vào commit
+4. git commit -m "message": tạo commit với message 
